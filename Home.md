@@ -14,7 +14,7 @@ ___
 *  [Recognition Modules](https://github.com/Tabjones/pacman_vision/wiki/4---Recognition-Modules)
         - Modules for object recognition and pose estimation, plus 3D object tracking.
 *  [Listener Module](https://github.com/Tabjones/pacman_vision/wiki/5---Listener-Module)
-        - Module for listening to a Robot Kinematics and perform precise filtering to remove it from the point cloud.
+        - Module for listening to a Robot Kinematics and perform precise filtering to remove it from the point cloud stream.
 
 ___
 
