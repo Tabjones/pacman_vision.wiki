@@ -3,7 +3,7 @@ ___
 
 You always get PaCMaN Vision basic node (or __bare-bone__) regardless of the build configuration you adopted (see [Build Instructions](https://github.com/Tabjones/pacman_vision/wiki/Build-Instructions)).
 
-The basic node lets you apply some filters in real time to the stream of acquired point clouds coming from the [Sensor Module]() and republish the modified stream into `/pacman_vision/scene_processed` topic. Filters actually implemented are:
+The basic node lets you apply some filters in real time to the stream of acquired point clouds coming from the [Sensor Module](https://github.com/Tabjones/pacman_vision/wiki/Sensor-Module) and republish the modified stream into `/pacman_vision/scene_processed` topic. Filters actually implemented are:
 
   * Cropping filter: Creates a bounding box with dimensions specified by `Cropping Filter Limits' and remove everything outside the bounds. You can optionally publish a marker (transparent red box) showing the filter limits.
   * Downsampling filter: Applies a Voxel Grid filter to the stream (after the eventual cropping filter), effectively reducing the number of points in the cloud stream.
