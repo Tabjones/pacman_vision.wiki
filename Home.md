@@ -11,6 +11,10 @@ ___
         - Basic node usage instructions and capabilities.
 *  [Sensor Module](https://github.com/Tabjones/pacman_vision/wiki/Sensor-Module)
         - Sensor Module usage and capabilities.
+*  [Recognition Modules](https://github.com/Tabjones/pacman_vision/wiki/4---Recognition-Modules)
+        - Modules for object recognition and pose estimation, plus 3D object tracking.
+*  [Listener Module](https://github.com/Tabjones/pacman_vision/wiki/5---Listener-Module)
+        - Module for listening to a Robot Kinematics and perform precise filtering to remove it from the point cloud.
 
 ___
 
