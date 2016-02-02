@@ -1,30 +1,41 @@
-TODO
+___
 
-### Pose Estimation Library (Optional)###
-PaCMan-Vision uses Pose Estimation Library (pel) to perform online pose estimation of objects and
-tracking, these features are entirely optional, however if you want them you'll need to install [pel](https://github.com/Tabjones/Pose-Estimation-Library).
+Recognition Modules provide two additional modules for object recognition, pose estimation and 3D object tracking from the processed cloud stream. These are the `Estimator Module` and the `Tracker Module`.
 
-To do that you can either clone the library into your catkin source space directly and let it compile it
-along with other pure catkin packages, or install it system wide via CMake.
-
-* For a catkin install:
+To enable both you have to set the CMake variable
 ```
-cd ~/catkin_ws/src/
-git clone https://github.com/Tabjones/Pose-Estimation-Library
+    PACV_BUILD_RECOGNITION
 ```
-And let it compile when you execute `catkin build`.
+to `1` from the top-level CMakeLists.txt or by passing `-DPACV_BUILD_RECOGNITION=1` to CMake command line.
 
-* For a system-wide install:
+These two Modules require an additional dependency: [Pose Estimation Library (PEL)](https://github.com/Tabjones/Pose-Estimation-Library), to install it follow the next Section.
+
+## Pose Estimation Library (PEL)
+PaCMaN Vision uses PEL to perform online pose estimation of objects and
+tracking, this works via a database of known object poses, which PaCMaN Vision build process already downloads for you. The database contains some `Ikea kitchen objects` like mugs and containers, however if you want to use or create a different database you are encouraged to read [PEL wiki pages](http://federicocp.bitbucket.org/pel/index.html).
+
+To install PEL just clone it into your catkin workspace and let it build along side your workspace with `catkin build`:
+
 ```
+roscd && cd ../src
 git clone https://github.com/Tabjones/Pose-Estimation-Library pel
-cd pel && mkdir build && cd build
-cmake ..
-make && sudo make install
+cd ..
+catkin build
 ```
-Additional informations can be found on the package page.
+_Note_ To be able to build PEL into the catkin workspace you __have to__ use `catkin build` command from
+`catkin_tools` package, `catkin_make` won't be able to handle a pure CMake package like PEL.
 
-### Step 4 - Other ROS Packages Needed at Exec-time###
-Pacman-Vision expects to find the following packages at execution time:
+If you don't want to use `catkin_tools` you must install PEL into the system, for example into `/usr/local`
+prefix. Instructions on how to do it are found on [PEL project page](https://github.com/Tabjones/Pose-Estimation-Library).
 
-* [Calibration](https://github.com/CentroEPiaggio/calibration)
-* [Asus Scanner Models](https://github.com/pacman-project/pacman-object-database)
+## [Asus Scanner Models](https://github.com/pacman-project/pacman-object-database)
+You will also need this package at runtime, because it provides the meshes of the objects you are identifying/tracking, and PaCMaN Vision expects to find those meshes.
+
+Just clone the package into your catkin workspace to fulfill this dependency.
+
+### Estimator Module
+![Estimator Module](https://cloud.githubusercontent.com/assets/1950251/12723307/275b07d0-c909-11e5-9f82-cdb524847532.png)
+### Tracker Module
+![Tracker Module](https://cloud.githubusercontent.com/assets/1950251/12723311/2b50ad90-c909-11e5-9040-233b1cf22a83.gif)
+
+___
