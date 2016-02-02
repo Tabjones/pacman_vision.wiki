@@ -4,10 +4,10 @@
 ___
 
 *  [Build Instructions](https://github.com/Tabjones/pacman_vision/wiki/Build-Instructions)
-        Install and build instruction, with basic dependencies.
+        - Install and build instruction, with basic dependencies.
 *  [Basic Node](https://github.com/Tabjones/pacman_vision/wiki/Basic-Node)
-        Basic node usage instructions and capabilities.
+        - Basic node usage instructions and capabilities.
 *  [Sensor Module](https://github.com/Tabjones/pacman_vision/wiki/Sensor-Module)
-        Sensor Module usage and capabilities.
+        - Sensor Module usage and capabilities.
 
 ___
