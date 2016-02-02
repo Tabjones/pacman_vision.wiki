@@ -30,13 +30,16 @@ In case you want to install it just type:
 
 Then, follow their documentation on how to configure the ROS workspace to work with it.
 
-### 4- A compiler that supports at least C++11, for example GCC > 4.8
-### 5- [Point Cloud Library, PCL](http://pointclouds.org/) at version 1.7.2 (latest stable as of today)
-If you have Ubuntu 14.04 you will need to compile PCL from source, since there is no version 1.7.2 on Ubuntu repositories.
-Don't worry it's easy, just read the detailed instructions [on PCL wiki](http://pointclouds.org/downloads/source.html), or follow these condensed instructions:
+### 4- A compiler that supports at least C++11
+For example GCC > 4.8 is fine.
+### 5- [Point Cloud Library, PCL](http://pointclouds.org/) at version 1.7.2
+1.7.2 is the latest stable version, as of today. PaCMaN Vision requires some functionalities in 1.7.2 which are not included into 1.7.1.
+If you have Ubuntu 14.04 you will need to compile PCL from source, since there is no version 1.7.2 on Ubuntu repositories, only 1.7.1, technically you don't have to uninstall 1.7.1, since both version can coexist without much hassle. 1.7.2 will in fact be installed into `/usr/local` prefix, while 1.7.1 from ubuntu repositories will live into `/usr` prefix, so nothing will get overwritten.
+
+To install PCL 1.7.2 from source you can read the detailed instructions [on PCL wiki](http://pointclouds.org/downloads/source.html), or follow these condensed instructions:
 
       ```
-      cd <YOUR-PCL-SOURCE-DIR>
+      cd <YOUR-PCL-SOURCE-LOCATION>
       git clone https://github.com/PointCloudLibrary/pcl pcl
       cd pcl
       git checkout pcl-1.7.2
