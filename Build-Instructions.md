@@ -9,7 +9,7 @@ PACV_BUILD_XXXXX
 
 Set them to `1` or `0` in order to build/skip the relative module. You can easily do this with CMake by passing the argument `-DPACV_BUILD_XXXXX` to the catkin_make macro (or catkin build in case you installed `catkin_tools`, see below).
 
-By disabling all the modules you'll get the the __bare-bone__ version of PaCMan Vision, which needs the following software. Other modules might have more dependencies, listed on the relative Module wiki page.
+By disabling all the modules you'll get the the __bare-bone__ version of PaCMan Vision, which needs the following software. Other modules might have more dependencies, listed on its Module wiki page.
 ### 1- [CMake](http://cmake.org/) 
 At least version 2.8.11. This is used also by ROS and catkin, so you should already have it, just make sure your version is high enough (2.8.11).
 
