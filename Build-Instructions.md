@@ -54,3 +54,11 @@ You will need at least version 4.8, which should be already installed on Ubuntu 
 ```
 sudo apt-get install libqt4-dev libqt4-dev-bin
 ```
+
+## Build
+
+When everything is set up you can build your workspace with PaCMaN Vision in it.
+```
+roscd && cd ..
+catkin build # catkin_make without catkin_tools
+```
