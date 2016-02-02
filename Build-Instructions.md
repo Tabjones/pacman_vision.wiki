@@ -4,7 +4,7 @@ To control which part of the package you want to include in the build process, s
 These variables are called:
 
 ```
-PACV_BUILD_XXXXX
+    PACV_BUILD_XXXXX
 ```
 
 Set them to `1` or `0` in order to build/skip the relative module. You can easily do this with CMake by passing the argument `-DPACV_BUILD_XXXXX` to the catkin_make macro (or catkin build in case you installed `catkin_tools`, see below).
@@ -52,13 +52,13 @@ To install PCL 1.7.2 from source you can read the detailed instructions [on PCL 
 You will need at least version 4.8, which should be already installed on Ubuntu 14.04. In case you need to install them just type:
 
 ```
-sudo apt-get install libqt4-dev libqt4-dev-bin
+   sudo apt-get install libqt4-dev libqt4-dev-bin
 ```
 
 ## Build
 
 When everything is set up you can build your workspace with PaCMaN Vision in it.
 ```
-roscd && cd ..
-catkin build # catkin_make without catkin_tools
+   roscd && cd ..
+   catkin build     # or catkin_make without catkin_tools
 ```
