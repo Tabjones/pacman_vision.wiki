@@ -38,7 +38,7 @@ If you have Ubuntu 14.04 you will need to compile PCL from source, since there i
 
 To install PCL 1.7.2 from source you can read the detailed instructions [on PCL wiki](http://pointclouds.org/downloads/source.html), or follow these condensed instructions:
 
-      ```
+```
       cd <YOUR-PCL-SOURCE-LOCATION>
       git clone https://github.com/PointCloudLibrary/pcl pcl
       cd pcl
@@ -46,7 +46,7 @@ To install PCL 1.7.2 from source you can read the detailed instructions [on PCL 
       mkdir build && cd build
       cmake -DCMAKE_BUILD_TYPE=Release ..
       make && sudo make install
-      ```
+```
 
 ### 6- [Qt Libraries](http://www.qt.io/)
 You will need at least version 4.8, which should be already installed on Ubuntu 14.04. In case you need to install them just type:
