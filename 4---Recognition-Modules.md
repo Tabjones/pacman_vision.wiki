@@ -44,8 +44,17 @@ For each cluster found, Estimator runs a PEL progressive bisection algorithm, tr
 The options "publish markers" and "broadcast tf" control if the module needs to perform these two things or not.
 
 Other options which control PEL algorithm behavior can be read in detail on the PEL wiki pages, in most scenarios the default parameters are just fine.
+
+Once running, Estimator module starts a pose estimation only when the user call the service `/pacman_vision/estimator/estimate` or when he clicks the Gui button (which calls the service for you).
  
 ### Tracker Module
 ![Tracker Module](https://cloud.githubusercontent.com/assets/1950251/12723311/2b50ad90-c909-11e5-9040-233b1cf22a83.gif)
 
 ___
+
+| Estimator Module Summary |  | PACV_BUILD_RECOGNITION=1 |
+|:-- | :--: | --: |
+| /pacman_vision/estimator/estimate | __service__ | Start a pose estimation procedure on last available frame of precessed scene.|
+| /pacman_vision/markers | __topic__ | Rviz Marker Array containing meshes of estimated objects, in green. |
+| _object poses_ | __Tf__ | Broadcast poses of estimated objects with respect to the camera frame. |
+| | __dependency__ | Pose Estimation Library (PEL) |
