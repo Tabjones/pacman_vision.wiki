@@ -50,5 +50,6 @@ ___
 | Sensor Module Summary | | |
 |:-- | :--: | --: |
 | *Subscribers* | __topics__ | Subscribe to a stream of raw point clouds. |
+| *Sensor frame* | __Tf__ | Broadcasts the internal sensor reference frame transformation, if activated.|
 | Kinect2 Processor | __functionality__ | Create point clouds from Kinect2 internally.|
 | | __dependency__ | LibFreenect2 |
