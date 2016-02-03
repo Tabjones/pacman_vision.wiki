@@ -35,6 +35,16 @@ Just clone the package into your catkin workspace to fulfill this dependency.
 
 ### Estimator Module
 ![Estimator Module](https://cloud.githubusercontent.com/assets/1950251/12723307/275b07d0-c909-11e5-9f82-cdb524847532.png)
+
+This module provides an interface to [PEL](http://federicocp.bitbucket.org/pel/index.html) to perform object recognition and pose estimation directly on the processed stream of point clouds. In order for PEL to correctly recognize objects a database of poses must be present in the `database` folder of PaCMaN Vision, the standard _PaCMaN Ikea Object Database_ is already downloaded and unpacked into that folder for you, during the build process of PaCMaN Vision.
+
+Estimator Module clusters object based on Euclidean point distance, thus objects cannot be too "near" or they would be clustered as a single object, likely ending in a failed pose estimation. The clustering tolerance parameter controls the maximum distance above which two group of points are considered two distinct clusters.
+
+For each cluster found, Estimator runs a PEL progressive bisection algorithm, trying to estimate its pose. If it succeeds a green marker, representing the object mesh, is correctly aligned on the scene and it is published on PaCMaN Vision marker topics. Also its 6DOF pose with respect to the camera is broadcasted on ROS Tf topic.
+The options "publish markers" and "broadcast tf" control if the module needs to perform these two things or not.
+
+Other options which control PEL algorithm behavior can be read in detail on the PEL wiki pages, in most scenarios the default parameters are just fine.
+ 
 ### Tracker Module
 ![Tracker Module](https://cloud.githubusercontent.com/assets/1950251/12723311/2b50ad90-c909-11e5-9040-233b1cf22a83.gif)
 
