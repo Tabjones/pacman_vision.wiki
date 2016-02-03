@@ -22,3 +22,9 @@ Provided Gui has various parameters to control what to listen to and what to rem
 A service is also provided to perform an "In-Hand" segmentation, giving in response the point cloud of what is currently held in the robot hand, removing points belonging to the robot hand links. Optionally, the hand point cloud can also be obtained and both can be saved to disk for subsequent offline processing.
 
 The service is called `/pacman_vision/listener/get_cloud_in_hand` and can also be called from the relative Gui button.
+___
+
+| Listener Module Summary |  | PACV_BUILD_LISTENER=1 |
+|:-- | :--: | --: |
+| /pacman_vision/listener/get_cloud_in_hand | __service__ | Start an "in-hand" segmentation and get resulting clouds.|
+| /pacman_vision/markers | __topic__ | Rviz Marker Array containing bounding box of robot links. |
