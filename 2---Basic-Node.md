@@ -18,6 +18,7 @@ Finally the Gui provides two button `Master Disable` and `Master Reset`:
 
  *  Master disable lets you pause _all_ the functionality of the node, including modules, stopping cloud stream processing and consequently lowering cpu usage to near zero. The node however will remain registered on ROS network, so that, when you re-enable it again all the functionalities will resume as if nothing happened.
  *  Master reset lets you reset the node completely, killing all the modules and reloading the last loaded configuration.
+
 ___
 
 | Basic Node Summary |  | |
