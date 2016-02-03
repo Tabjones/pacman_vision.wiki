@@ -12,7 +12,12 @@ The basic node lets you apply some filters in real time to the stream of acquire
 
 Basic node, also provides saving and loading of configurations to/from yaml files, with the buttons provided in the Gui. Note that if you want to load a specific configuration from the launch file (not the Gui), yaml file must be stored into `config` subfolder of PaCMaN Vision.
 
-Finally, Basic node gives you the ability to save a single processed point cloud from the stream into a pcd file on disk, this can be either done by calling the service `/pacman_vision/get_scene_processed` or by clicking the relative Gui button (which just calls the service for you).
+Basic node gives you the ability to save a single processed point cloud from the stream into a pcd file on disk, this can be either done by calling the service `/pacman_vision/get_scene_processed` or by clicking the relative Gui button (which just calls the service for you).
+
+Finally the Gui provides two button `Master Disable` and `Master Reset`:
+
+ *  Master disable lets you pause _all_ the functionality of the node, including modules, stopping cloud stream processing and consequently lowering cpu usage to near zero. The node however will remain registered on ROS network, so that, when you re-enable it again all the functionalities will resume as if nothing happened.
+ *  Master reset lets you reset the node completely, killing all the modules and reloading the last loaded configuration.
 ___
 
 | Basic Node Summary |  | |
