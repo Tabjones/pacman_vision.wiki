@@ -5,11 +5,11 @@
 Read the following documentation to learn how to use PaCMaN Vision.
 ___
 
-*  [Build Instructions](https://github.com/Tabjones/pacman_vision/wiki/Build-Instructions)
+*  [Build Instructions](https://github.com/Tabjones/pacman_vision/wiki/1--Build-Instructions)
         - Install and build instruction, with basic dependencies.
-*  [Basic Node](https://github.com/Tabjones/pacman_vision/wiki/Basic-Node)
+*  [Basic Node](https://github.com/Tabjones/pacman_vision/wiki/2---Basic-Node)
         - Basic node usage instructions and capabilities.
-*  [Sensor Module](https://github.com/Tabjones/pacman_vision/wiki/Sensor-Module)
+*  [Sensor Module](https://github.com/Tabjones/pacman_vision/wiki/3--Sensor-Module)
         - Sensor Module usage and capabilities.
 *  [Recognition Modules](https://github.com/Tabjones/pacman_vision/wiki/4---Recognition-Modules)
         - Modules for object recognition and pose estimation, plus 3D object tracking.
