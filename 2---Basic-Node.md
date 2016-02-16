@@ -23,6 +23,6 @@ ___
 
 | Basic Node Summary |  | |
 |:-- | :--: | --: |
-| /pacman_vision/scene_processed | __topic__ | Republish filtered stream of point clouds |
+| /pacman_vision/processed_scene | __topic__ | Republish filtered stream of point clouds |
 | /pacman_vision/get_scene_processed | __service__ | Get a single filtered point cloud and optionally save it to disk|
 | /pacman_vision/markers | __topic__ | Rviz Marker Array  containing all the markers published by the node, including those published by other modules |
